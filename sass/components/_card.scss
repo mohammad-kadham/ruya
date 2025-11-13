@@ -1,0 +1,41 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+.card {
+    display: inline-block;
+    height: 50rem;
+    width: 30rem;
+    background-color: $color-primary;
+    border-radius: 5px;
+    box-shadow: 1px 2px 3px rgba(0, 0, 0, 0.527);
+    text-align: center;
+    padding: 3rem 1rem;
+    transition: all 0.2s ease-in-out;
+    @include respond(tab-port){
+        margin-bottom: 2rem;
+    }
+   
+ 
+    &__title {
+        font-size: 3rem;
+        color: $color-white;
+        margin-bottom: 3rem;
+    }
+
+    &__paragraph {
+        color: $color-white;
+        font-size: 1.2rem;
+        line-height: 1.5;
+        text-align: justify;
+    }
+
+    &__icon {
+        height: 10rem;
+        padding: 1rem;
+    }
+
+    &:hover {
+        transform: translateY(-3px);
+        box-shadow: 1px 2px 5px rgba(0, 0, 0, 0.527);
+    }
+}

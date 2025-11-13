@@ -1,0 +1,51 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+html{
+    font-family: "Cairo", sans-serif; 
+}
+.heading-primary{
+    color: $color-white;
+   text-align: center;
+   text-shadow: 0 1px 2px rgba(0, 0, 0, 0.219);
+    &__main{
+        display: block;
+        font-size: 10rem;
+        @include respond(phone){
+          font-size: 5rem;
+        }
+    }
+    &__sub{
+        font-size: 2rem;
+         @include respond(phone){
+          font-size: 1rem;
+        }
+    }
+}
+
+.heading-secondary{
+color: $color-white;
+  text-align: center;
+    font-size:5em;
+   text-shadow: 0 1px 2px rgba(0, 0, 0, 0.219);
+}
+
+.cairo-font {
+  font-family: "Cairo", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+  font-variation-settings:
+    "slnt" 0;
+}
+
+
+// <weight>: Use a value from 100 to 900
+// <uniquifier>: Use a unique and descriptive class name
+
+.montserrat-font {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+}

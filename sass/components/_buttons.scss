@@ -1,0 +1,36 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+.btn {
+
+    background-color: $color-primary;
+    color: $color-white;
+    width: 15rem;
+    height: 5rem;
+    border-radius: 5px;
+    border: none;
+    font-family: "Cairo", sans-serif;
+    font-size: 2rem;
+    padding: 1rem;
+    box-shadow: 1px 2px 3px rgba(0, 0, 0, 0.356);
+    display: inline-block;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+
+     &:hover {
+        transform: translateY(-3px);
+        box-shadow: 1px 4px 6px rgba(0, 0, 0, 0.356);
+    }
+
+    &:active {
+        transform: translateY(2px);
+        box-shadow: 1px 1px 2px rgba(0, 0, 0, 0.2);
+    }
+
+
+}
+
+.btn-white{
+    background-color: $color-secondary;
+}

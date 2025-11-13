@@ -1,0 +1,17 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+.footer{
+    padding: 15rem 0rem;
+    background-color: $color-black-light;
+
+    &__list{
+        display: flex;
+        flex-direction: column;
+    }
+    &__logo{
+        height: 30rem;
+    }
+    &__copyright{
+        color: $color-white;
+    }
+}

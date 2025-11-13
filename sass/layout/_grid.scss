@@ -1,0 +1,17 @@
+@use '../abstracts/mixins' as *;
+.container{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+    @include respond(tab-port){
+   flex-direction: column;
+    }
+   
+    @include respond(phone){
+   flex-direction: column;
+    }
+}
+.col{
+    text-align: center;
+}
